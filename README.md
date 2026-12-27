@@ -75,6 +75,7 @@ Each folder has a README with the command and the output of every example. A few
 | 41 | [How to Work With Dates and Times in Zig](https://blog.petehouston.com/posts/zig-dates-times) | [`41-zig-dates-times`](41-zig-dates-times) | Clocks, durations, calendar dates and time zones |
 | 42 | [How to Call C Code in Zig](https://blog.petehouston.com/posts/zig-call-c-code) | [`42-zig-call-c-code`](42-zig-call-c-code) | Call C functions, compile C files and translate headers |
 | 43 | [How to Compile Zig to WebAssembly](https://blog.petehouston.com/posts/zig-webassembly) | [`43-zig-webassembly`](43-zig-webassembly) | Run Zig in the browser and in Node.js |
+| 44 | [How to Fix Common Zig Errors](https://blog.petehouston.com/posts/common-zig-errors) | [`44-common-zig-errors`](44-common-zig-errors) | Frequent compiler errors and crashes, with their causes |
 
 ## Having a question?
 
