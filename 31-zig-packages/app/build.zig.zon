@@ -1,0 +1,9 @@
+.{
+    .name = .app,
+    .version = "0.1.0",
+    .fingerprint = 0xc96e70cf2f962718,
+    .dependencies = .{
+        .textkit = .{ .path = "../textkit" },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src" },
+}

@@ -1,0 +1,12 @@
+.{
+    .name = .textkit,
+    .version = "1.0.0",
+    .fingerprint = 0x5758686049360aee,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

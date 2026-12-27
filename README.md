@@ -61,6 +61,9 @@ Each folder has a README with the command and the output of every example. A few
 | 27 | [Async Programming in Zig](https://blog.petehouston.com/posts/zig-async-programming) | [`27-zig-async-programming`](27-zig-async-programming) | Tasks, groups, cancellation and queues with `std.Io` |
 | 28 | [Vectors in Zig](https://blog.petehouston.com/posts/zig-vectors) | [`28-zig-vectors`](28-zig-vectors) | Calculate with several numbers at once |
 | 29 | [Runtime Safety in Zig](https://blog.petehouston.com/posts/zig-runtime-safety) | [`29-zig-runtime-safety`](29-zig-runtime-safety) | What Zig checks at run time, and the four build modes |
+| 30 | [How to Use the Zig Build System](https://blog.petehouston.com/posts/zig-build-system) | [`30-zig-build-system`](30-zig-build-system) | Write a `build.zig` with steps, options and libraries |
+| 31 | [How to Manage Packages in Zig](https://blog.petehouston.com/posts/zig-packages) | [`31-zig-packages`](31-zig-packages) | Make a package and use it in another project |
+| 32 | [How to Build a Zig Program for Another Platform](https://blog.petehouston.com/posts/zig-cross-compile) | [`32-zig-cross-compile`](32-zig-cross-compile) | Build for Windows, Linux and macOS from one computer |
 
 ## Having a question?
 
