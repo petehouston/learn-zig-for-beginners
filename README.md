@@ -51,6 +51,10 @@ Each folder has a README with the command and the output of every example. A few
 | 17 | [Pointers in Zig](https://blog.petehouston.com/posts/zig-pointers) | [`17-zig-pointers`](17-zig-pointers) | Addresses, pointers to many items, and alignment |
 | 18 | [Memory Allocators in Zig](https://blog.petehouston.com/posts/zig-memory-allocators) | [`18-zig-memory-allocators`](18-zig-memory-allocators) | Request and free memory, find leaks, use arenas |
 | 19 | [Lists and Hash Maps in Zig](https://blog.petehouston.com/posts/zig-lists-hash-maps) | [`19-zig-lists-hash-maps`](19-zig-lists-hash-maps) | `ArrayList`, hash maps, sets, queues and linked lists |
+| 20 | [Comptime in Zig](https://blog.petehouston.com/posts/zig-comptime) | [`20-zig-comptime`](20-zig-comptime) | Code that runs while the program is being compiled |
+| 21 | [Generics in Zig](https://blog.petehouston.com/posts/zig-generics) | [`21-zig-generics`](21-zig-generics) | Functions and types that work with any type |
+| 22 | [Interfaces in Zig](https://blog.petehouston.com/posts/zig-interfaces) | [`22-zig-interfaces`](22-zig-interfaces) | Tagged unions, function pointers and tables of functions |
+| 23 | [Iterators in Zig](https://blog.petehouston.com/posts/zig-iterators) | [`23-zig-iterators`](23-zig-iterators) | Use iterators and write your own |
 
 ## Having a question?
 
