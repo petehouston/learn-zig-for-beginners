@@ -76,6 +76,8 @@ Each folder has a README with the command and the output of every example. A few
 | 42 | [How to Call C Code in Zig](https://blog.petehouston.com/posts/zig-call-c-code) | [`42-zig-call-c-code`](42-zig-call-c-code) | Call C functions, compile C files and translate headers |
 | 43 | [How to Compile Zig to WebAssembly](https://blog.petehouston.com/posts/zig-webassembly) | [`43-zig-webassembly`](43-zig-webassembly) | Run Zig in the browser and in Node.js |
 | 44 | [How to Fix Common Zig Errors](https://blog.petehouston.com/posts/common-zig-errors) | [`44-common-zig-errors`](44-common-zig-errors) | Frequent compiler errors and crashes, with their causes |
+| 45 | [How to Build a Number Guessing Game in Zig](https://blog.petehouston.com/posts/zig-number-guessing-game) | [`45-zig-number-guessing-game`](45-zig-number-guessing-game) | A game with levels, hints and saved records |
+| 46 | [How to Build a Calculator in Zig](https://blog.petehouston.com/posts/zig-calculator) | [`46-zig-calculator`](46-zig-calculator) | Read and calculate expressions, with variables |
 
 ## Having a question?
 
