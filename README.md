@@ -67,6 +67,12 @@ Each folder has a README with the command and the output of every example. A few
 | 33 | [How to Write Unit Tests in Zig](https://blog.petehouston.com/posts/zig-unit-tests) | [`33-zig-unit-tests`](33-zig-unit-tests) | Write tests, find leaks, skip and filter tests |
 | 34 | [How to Debug a Zig Program](https://blog.petehouston.com/posts/debug-zig-program) | [`34-debug-zig-program`](34-debug-zig-program) | Read error messages and traces, log, and use a debugger |
 | 35 | [How to Format and Document Zig Code](https://blog.petehouston.com/posts/format-document-zig-code) | [`35-format-document-zig-code`](35-format-document-zig-code) | `zig fmt`, doc comments and generated documentation |
+| 36 | [How to Read User Input in Zig](https://blog.petehouston.com/posts/zig-read-user-input) | [`36-zig-read-user-input`](36-zig-read-user-input) | Read lines and numbers from the keyboard or a pipe |
+| 37 | [How to Read and Write Files in Zig](https://blog.petehouston.com/posts/zig-read-write-files) | [`37-zig-read-write-files`](37-zig-read-write-files) | Read, write and append files, and work with folders |
+| 38 | [How to Read Command Line Arguments in Zig](https://blog.petehouston.com/posts/zig-command-line-arguments) | [`38-zig-command-line-arguments`](38-zig-command-line-arguments) | Arguments, flags, exit codes and environment variables |
+| 39 | [How to Work With JSON in Zig](https://blog.petehouston.com/posts/zig-json) | [`39-zig-json`](39-zig-json) | Parse JSON into structs and write it back |
+| 40 | [How to Send HTTP Requests in Zig](https://blog.petehouston.com/posts/zig-http-requests) | [`40-zig-http-requests`](40-zig-http-requests) | GET and POST requests, headers, JSON and timeouts |
+| 41 | [How to Work With Dates and Times in Zig](https://blog.petehouston.com/posts/zig-dates-times) | [`41-zig-dates-times`](41-zig-dates-times) | Clocks, durations, calendar dates and time zones |
 
 ## Having a question?
 
