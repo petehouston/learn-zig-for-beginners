@@ -78,6 +78,8 @@ Each folder has a README with the command and the output of every example. A few
 | 44 | [How to Fix Common Zig Errors](https://blog.petehouston.com/posts/common-zig-errors) | [`44-common-zig-errors`](44-common-zig-errors) | Frequent compiler errors and crashes, with their causes |
 | 45 | [How to Build a Number Guessing Game in Zig](https://blog.petehouston.com/posts/zig-number-guessing-game) | [`45-zig-number-guessing-game`](45-zig-number-guessing-game) | A game with levels, hints and saved records |
 | 46 | [How to Build a Calculator in Zig](https://blog.petehouston.com/posts/zig-calculator) | [`46-zig-calculator`](46-zig-calculator) | Read and calculate expressions, with variables |
+| 47 | [How to Build a Todo App in Zig](https://blog.petehouston.com/posts/zig-todo-app) | [`47-zig-todo-app`](47-zig-todo-app) | A command line todo list that is saved as JSON |
+| 48 | [How to Build a File Search Tool in Zig](https://blog.petehouston.com/posts/zig-file-search-tool) | [`48-zig-file-search-tool`](48-zig-file-search-tool) | Search for text in all files of a folder |
 
 ## Having a question?
 

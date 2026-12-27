@@ -1,0 +1,4 @@
+start
+error: disk full
+retry
+Error again
