@@ -80,6 +80,7 @@ Each folder has a README with the command and the output of every example. A few
 | 46 | [How to Build a Calculator in Zig](https://blog.petehouston.com/posts/zig-calculator) | [`46-zig-calculator`](46-zig-calculator) | Read and calculate expressions, with variables |
 | 47 | [How to Build a Todo App in Zig](https://blog.petehouston.com/posts/zig-todo-app) | [`47-zig-todo-app`](47-zig-todo-app) | A command line todo list that is saved as JSON |
 | 48 | [How to Build a File Search Tool in Zig](https://blog.petehouston.com/posts/zig-file-search-tool) | [`48-zig-file-search-tool`](48-zig-file-search-tool) | Search for text in all files of a folder |
+| 49 | [How to Build a Web Server in Zig](https://blog.petehouston.com/posts/zig-web-server) | [`49-zig-web-server`](49-zig-web-server) | A guest book with a form, a JSON address and static files |
 
 ## Having a question?
 
