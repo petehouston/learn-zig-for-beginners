@@ -28,6 +28,12 @@ Each folder has a README with the command and the output of every example. A few
 - Times, memory addresses and thread numbers in the output are different on every computer.
 - On Windows, write `.\name.exe` where a command says `./name`.
 
+## All posts
+
+| # | Post | Code | Summary |
+|---|---|---|---|
+| 1 | [How to Install Zig and Run Your First Program](https://blog.petehouston.com/posts/install-zig-first-program) | [`01-install-zig-first-program`](01-install-zig-first-program) | Install Zig on Linux, macOS or Windows and run a first program |
+
 ## Having a question?
 
 If you have any question, open an issue on this repo or send me a message through the [contact page](https://blog.petehouston.com/contact) on my blog.
