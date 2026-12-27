@@ -1,0 +1,34 @@
+# Build output
+.zig-cache/
+zig-out/
+zig-pkg/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.pdb
+*.wasm
+
+# Files that the examples write
+/01-install-zig-first-program/hello
+/01-install-zig-first-program/hello-*
+/09-zig-defer/notes.txt
+/29-zig-runtime-safety/07-oops
+/32-zig-cross-compile/05-cprint
+/34-debug-zig-program/06-average
+/35-format-document-zig-code/docs/
+/36-zig-read-user-input/count
+/37-zig-read-write-files/*.txt
+/37-zig-read-write-files/*.log
+/38-zig-command-line-arguments/main
+/38-zig-command-line-arguments/check
+/38-zig-command-line-arguments/env
+/39-zig-json/settings.json
+/40-zig-http-requests/books.json
+/42-zig-call-c-code/06-sqlite/sqlite.zig
+/42-zig-call-c-code/08-call-zig-from-c/words
+/45-zig-number-guessing-game/best.json
+/47-zig-todo-app/todo.json
+/48-zig-file-search-tool/find-text
+/48-zig-file-search-tool/demo/
