@@ -48,6 +48,9 @@ Each folder has a README with the command and the output of every example. A few
 | 14 | [Optionals in Zig](https://blog.petehouston.com/posts/zig-optionals) | [`14-zig-optionals`](14-zig-optionals) | Values that may be missing: `?T`, `orelse` and `.?` |
 | 15 | [Error Handling in Zig](https://blog.petehouston.com/posts/zig-error-handling) | [`15-zig-error-handling`](15-zig-error-handling) | Error sets, `try`, `catch` and error traces |
 | 16 | [Type Conversion in Zig](https://blog.petehouston.com/posts/zig-type-conversion) | [`16-zig-type-conversion`](16-zig-type-conversion) | Coercion, casts, and text to numbers and back |
+| 17 | [Pointers in Zig](https://blog.petehouston.com/posts/zig-pointers) | [`17-zig-pointers`](17-zig-pointers) | Addresses, pointers to many items, and alignment |
+| 18 | [Memory Allocators in Zig](https://blog.petehouston.com/posts/zig-memory-allocators) | [`18-zig-memory-allocators`](18-zig-memory-allocators) | Request and free memory, find leaks, use arenas |
+| 19 | [Lists and Hash Maps in Zig](https://blog.petehouston.com/posts/zig-lists-hash-maps) | [`19-zig-lists-hash-maps`](19-zig-lists-hash-maps) | `ArrayList`, hash maps, sets, queues and linked lists |
 
 ## Having a question?
 
