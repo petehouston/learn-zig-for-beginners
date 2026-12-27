@@ -57,6 +57,10 @@ Each folder has a README with the command and the output of every example. A few
 | 23 | [Iterators in Zig](https://blog.petehouston.com/posts/zig-iterators) | [`23-zig-iterators`](23-zig-iterators) | Use iterators and write your own |
 | 24 | [Builtin Functions in Zig](https://blog.petehouston.com/posts/zig-builtin-functions) | [`24-zig-builtin-functions`](24-zig-builtin-functions) | The functions that start with `@`, sorted by purpose |
 | 25 | [Modules in Zig](https://blog.petehouston.com/posts/zig-modules) | [`25-zig-modules`](25-zig-modules) | Imports, `pub`, folders and modules |
+| 26 | [Threads in Zig](https://blog.petehouston.com/posts/zig-threads) | [`26-zig-threads`](26-zig-threads) | Start threads and share data with mutexes and atomics |
+| 27 | [Async Programming in Zig](https://blog.petehouston.com/posts/zig-async-programming) | [`27-zig-async-programming`](27-zig-async-programming) | Tasks, groups, cancellation and queues with `std.Io` |
+| 28 | [Vectors in Zig](https://blog.petehouston.com/posts/zig-vectors) | [`28-zig-vectors`](28-zig-vectors) | Calculate with several numbers at once |
+| 29 | [Runtime Safety in Zig](https://blog.petehouston.com/posts/zig-runtime-safety) | [`29-zig-runtime-safety`](29-zig-runtime-safety) | What Zig checks at run time, and the four build modes |
 
 ## Having a question?
 
