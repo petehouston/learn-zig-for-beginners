@@ -39,6 +39,8 @@ Each folder has a README with the command and the output of every example. A few
 | 5 | [Operators in Zig](https://blog.petehouston.com/posts/zig-operators) | [`05-zig-operators`](05-zig-operators) | Arithmetic, comparisons, `and`, `or`, shifts and precedence |
 | 6 | [Conditionals in Zig](https://blog.petehouston.com/posts/zig-conditionals) | [`06-zig-conditionals`](06-zig-conditionals) | `if`, `switch`, ranges and choices made at compile time |
 | 7 | [Loops in Zig](https://blog.petehouston.com/posts/zig-loops) | [`07-zig-loops`](07-zig-loops) | `for`, `while`, labels, and loops that return a value |
+| 8 | [Functions in Zig](https://blog.petehouston.com/posts/zig-functions) | [`08-zig-functions`](08-zig-functions) | Parameters, return values, recursion and function pointers |
+| 9 | [Defer in Zig](https://blog.petehouston.com/posts/zig-defer) | [`09-zig-defer`](09-zig-defer) | Clean up with `defer` and `errdefer` |
 
 ## Having a question?
 
