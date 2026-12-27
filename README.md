@@ -73,6 +73,8 @@ Each folder has a README with the command and the output of every example. A few
 | 39 | [How to Work With JSON in Zig](https://blog.petehouston.com/posts/zig-json) | [`39-zig-json`](39-zig-json) | Parse JSON into structs and write it back |
 | 40 | [How to Send HTTP Requests in Zig](https://blog.petehouston.com/posts/zig-http-requests) | [`40-zig-http-requests`](40-zig-http-requests) | GET and POST requests, headers, JSON and timeouts |
 | 41 | [How to Work With Dates and Times in Zig](https://blog.petehouston.com/posts/zig-dates-times) | [`41-zig-dates-times`](41-zig-dates-times) | Clocks, durations, calendar dates and time zones |
+| 42 | [How to Call C Code in Zig](https://blog.petehouston.com/posts/zig-call-c-code) | [`42-zig-call-c-code`](42-zig-call-c-code) | Call C functions, compile C files and translate headers |
+| 43 | [How to Compile Zig to WebAssembly](https://blog.petehouston.com/posts/zig-webassembly) | [`43-zig-webassembly`](43-zig-webassembly) | Run Zig in the browser and in Node.js |
 
 ## Having a question?
 

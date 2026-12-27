@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Waves</title>
+<canvas id="screen" width="480" height="270"></canvas>
+<script type="module">
+    const { instance } = await WebAssembly.instantiateStreaming(fetch("waves.wasm"));
+    const zig = instance.exports;
+    const context = document.getElementById("screen").getContext("2d");
+
+    function frame(milliseconds) {
+        zig.draw(milliseconds / 1000);
+        const bytes = new Uint8ClampedArray(zig.memory.buffer, zig.getPixels(), 480 * 270 * 4);
+        context.putImageData(new ImageData(bytes, 480, 270), 0, 0);
+        requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+</script>
