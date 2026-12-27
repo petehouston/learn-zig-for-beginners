@@ -1,6 +1,6 @@
 # How to Compile Zig to WebAssembly
 
-The code for the post [How to Compile Zig to WebAssembly](https://blog.petehouston.com/posts/zig-webassembly). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Compile Zig to WebAssembly](https://blog.petehouston.com/posts/zig-webassembly). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Build a small .wasm file from Zig, call it from JavaScript, exchange text through memory, draw on a canvas, and run programs with WASI.
 

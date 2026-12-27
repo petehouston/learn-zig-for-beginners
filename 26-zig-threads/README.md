@@ -1,6 +1,6 @@
 # Threads in Zig
 
-The code for the post [Threads in Zig](https://blog.petehouston.com/posts/zig-threads). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Threads in Zig](https://blog.petehouston.com/posts/zig-threads). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Start and join threads in Zig, split work between processor cores, protect shared data with a mutex or atomics, and run tasks in a group.
 

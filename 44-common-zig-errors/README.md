@@ -1,6 +1,6 @@
 # How to Fix Common Zig Errors
 
-The code for the post [How to Fix Common Zig Errors](https://blog.petehouston.com/posts/common-zig-errors). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Fix Common Zig Errors](https://blog.petehouston.com/posts/common-zig-errors). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 The compiler errors and crashes that beginners meet most often in Zig, with the code that causes each one, what it means and how to repair it.
 

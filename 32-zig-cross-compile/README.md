@@ -1,6 +1,6 @@
 # How to Build a Zig Program for Another Platform
 
-The code for the post [How to Build a Zig Program for Another Platform](https://blog.petehouston.com/posts/zig-cross-compile). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a Zig Program for Another Platform](https://blog.petehouston.com/posts/zig-cross-compile). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Cross compile a Zig program for Windows, macOS, Linux or ARM with one option, pick the right target name, and handle platform differences in code.
 

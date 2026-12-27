@@ -1,6 +1,6 @@
 # Conditionals in Zig
 
-The code for the post [Conditionals in Zig](https://blog.petehouston.com/posts/zig-conditionals). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Conditionals in Zig](https://blog.petehouston.com/posts/zig-conditionals). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Make decisions in Zig with if, else and switch, use them as expressions, match ranges and lists, and jump between cases with a labeled switch.
 

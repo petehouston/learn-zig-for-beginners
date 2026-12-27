@@ -1,6 +1,6 @@
 # Numbers in Zig
 
-The code for the post [Numbers in Zig](https://blog.petehouston.com/posts/zig-numbers). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Numbers in Zig](https://blog.petehouston.com/posts/zig-numbers). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Work with integers and floats in Zig, from sizes and literals to overflow, division, rounding, math functions and printing numbers.
 

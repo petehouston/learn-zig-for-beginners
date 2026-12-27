@@ -1,6 +1,6 @@
 # Loops in Zig
 
-The code for the post [Loops in Zig](https://blog.petehouston.com/posts/zig-loops). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Loops in Zig](https://blog.petehouston.com/posts/zig-loops). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Repeat work in Zig with for and while, loop over ranges and several lists at once, change items in place, and leave a loop early with a value.
 

@@ -1,6 +1,6 @@
 # Structs in Zig
 
-The code for the post [Structs in Zig](https://blog.petehouston.com/posts/zig-structs). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Structs in Zig](https://blog.petehouston.com/posts/zig-structs). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Group values in a Zig struct, give fields defaults, add methods and constants, and use anonymous, packed and extern structs where they fit.
 

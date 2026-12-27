@@ -1,6 +1,6 @@
 # How to Build a Todo App in Zig
 
-The code for the post [How to Build a Todo App in Zig](https://blog.petehouston.com/posts/zig-todo-app). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a Todo App in Zig](https://blog.petehouston.com/posts/zig-todo-app). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Build a todo list for the terminal in Zig with add, list, done and remove commands, a JSON file for the tasks, safe saving and tests.
 

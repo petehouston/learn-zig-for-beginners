@@ -1,6 +1,6 @@
 # How to Build a Web Server in Zig
 
-The code for the post [How to Build a Web Server in Zig](https://blog.petehouston.com/posts/zig-web-server). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a Web Server in Zig](https://blog.petehouston.com/posts/zig-web-server). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Build a web server in Zig with the standard library. Answer requests, serve pages and files, read forms, return JSON and handle many clients.
 

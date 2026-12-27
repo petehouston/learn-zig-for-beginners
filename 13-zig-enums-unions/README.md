@@ -1,6 +1,6 @@
 # Enums and Unions in Zig
 
-The code for the post [Enums and Unions in Zig](https://blog.petehouston.com/posts/zig-enums-unions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Enums and Unions in Zig](https://blog.petehouston.com/posts/zig-enums-unions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Give names to a fixed set of choices with a Zig enum, attach data to each choice with a tagged union, and handle every case with switch.
 

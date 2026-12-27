@@ -1,6 +1,6 @@
 # Modules in Zig
 
-The code for the post [Modules in Zig](https://blog.petehouston.com/posts/zig-modules). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Modules in Zig](https://blog.petehouston.com/posts/zig-modules). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Split a Zig program into files with @import and pub, use a file as a struct, share a module between programs and find your way in the standard library.
 

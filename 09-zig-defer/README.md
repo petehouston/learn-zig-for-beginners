@@ -1,6 +1,6 @@
 # Defer in Zig
 
-The code for the post [Defer in Zig](https://blog.petehouston.com/posts/zig-defer). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Defer in Zig](https://blog.petehouston.com/posts/zig-defer). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Use defer in Zig to close files and free memory when a block ends, errdefer to undo work after an error, and see the order in which they run.
 

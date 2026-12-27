@@ -1,6 +1,6 @@
 # How to Work With JSON in Zig
 
-The code for the post [How to Work With JSON in Zig](https://blog.petehouston.com/posts/zig-json). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Work With JSON in Zig](https://blog.petehouston.com/posts/zig-json). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Parse JSON into Zig structs, deal with unknown and missing fields, read JSON of any shape, write it nicely and find the line of an error.
 

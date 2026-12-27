@@ -1,6 +1,6 @@
 # Async Programming in Zig
 
-The code for the post [Async Programming in Zig](https://blog.petehouston.com/posts/zig-async-programming). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Async Programming in Zig](https://blog.petehouston.com/posts/zig-async-programming). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Run several tasks at once in Zig with std.Io, wait for results, cancel what you no longer need, set timeouts and pass data through a queue.
 

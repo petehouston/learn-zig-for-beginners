@@ -1,6 +1,6 @@
 # Runtime Safety in Zig
 
-The code for the post [Runtime Safety in Zig](https://blog.petehouston.com/posts/zig-runtime-safety). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Runtime Safety in Zig](https://blog.petehouston.com/posts/zig-runtime-safety). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 See which mistakes Zig catches while a program runs, how to read a panic, what unreachable means, and how the four optimization modes differ.
 

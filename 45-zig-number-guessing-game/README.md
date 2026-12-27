@@ -1,6 +1,6 @@
 # How to Build a Number Guessing Game in Zig
 
-The code for the post [How to Build a Number Guessing Game in Zig](https://blog.petehouston.com/posts/zig-number-guessing-game). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a Number Guessing Game in Zig](https://blog.petehouston.com/posts/zig-number-guessing-game). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Build a guessing game in Zig step by step, with random numbers, checked input, difficulty levels, a best score in a file and tests.
 

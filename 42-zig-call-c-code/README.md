@@ -1,6 +1,6 @@
 # How to Call C Code in Zig
 
-The code for the post [How to Call C Code in Zig](https://blog.petehouston.com/posts/zig-call-c-code). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Call C Code in Zig](https://blog.petehouston.com/posts/zig-call-c-code). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Call C functions from Zig, translate a C header with the translate-c package, link a library such as SQLite, and export Zig functions to C.
 

@@ -1,6 +1,6 @@
 # Comptime in Zig
 
-The code for the post [Comptime in Zig](https://blog.petehouston.com/posts/zig-comptime). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Comptime in Zig](https://blog.petehouston.com/posts/zig-comptime). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Run Zig code while the program compiles, write functions with comptime parameters, loop over struct fields and print your own compile errors.
 

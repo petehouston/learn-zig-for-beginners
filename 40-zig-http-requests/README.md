@@ -1,6 +1,6 @@
 # How to Send HTTP Requests in Zig
 
-The code for the post [How to Send HTTP Requests in Zig](https://blog.petehouston.com/posts/zig-http-requests). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Send HTTP Requests in Zig](https://blog.petehouston.com/posts/zig-http-requests). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Send GET and POST requests in Zig, set headers, read the status and body, parse JSON answers, and deal with errors, redirects and timeouts.
 

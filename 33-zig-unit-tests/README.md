@@ -1,6 +1,6 @@
 # How to Write Unit Tests in Zig
 
-The code for the post [How to Write Unit Tests in Zig](https://blog.petehouston.com/posts/zig-unit-tests). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Write Unit Tests in Zig](https://blog.petehouston.com/posts/zig-unit-tests). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Write test blocks next to your Zig code, compare values with std.testing, find leaks, skip and filter tests, and let the fuzzer try random input.
 

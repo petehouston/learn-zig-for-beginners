@@ -1,6 +1,6 @@
 # Basic Syntax of Zig
 
-The code for the post [Basic Syntax of Zig](https://blog.petehouston.com/posts/zig-basic-syntax). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Basic Syntax of Zig](https://blog.petehouston.com/posts/zig-basic-syntax). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Learn how a Zig program is put together, from main and imports to statements, blocks, comments, names, keywords and formatted printing.
 

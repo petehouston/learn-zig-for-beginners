@@ -1,6 +1,6 @@
 # How to Read Command Line Arguments in Zig
 
-The code for the post [How to Read Command Line Arguments in Zig](https://blog.petehouston.com/posts/zig-command-line-arguments). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Read Command Line Arguments in Zig](https://blog.petehouston.com/posts/zig-command-line-arguments). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Read arguments, flags and options in Zig, set defaults, print a usage text, return exit codes and read environment variables.
 

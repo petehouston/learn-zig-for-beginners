@@ -1,6 +1,6 @@
 # Learn Zig for Beginners
 
-All the code from [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig), a series on [my blog](https://blog.petehouston.com). It starts with installing Zig and goes on to complete projects, such as a calculator and a web server. There is one folder for each post, and every program in it is complete and ready to run.
+All the code from [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners), a series on [my blog](https://blog.petehouston.com). It starts with installing Zig and goes on to complete projects, such as a calculator and a web server. There is one folder for each post, and every program in it is complete and ready to run.
 
 ## What you will learn
 

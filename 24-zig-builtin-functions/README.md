@@ -1,6 +1,6 @@
 # Builtin Functions in Zig
 
-The code for the post [Builtin Functions in Zig](https://blog.petehouston.com/posts/zig-builtin-functions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Builtin Functions in Zig](https://blog.petehouston.com/posts/zig-builtin-functions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Find the right Zig builtin for the job, grouped by use, from math, casts and type information to memory, pointers, atomics and compile errors.
 

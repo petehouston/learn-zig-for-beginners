@@ -1,6 +1,6 @@
 # How to Use the Zig Build System
 
-The code for the post [How to Use the Zig Build System](https://blog.petehouston.com/posts/zig-build-system). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Use the Zig Build System](https://blog.petehouston.com/posts/zig-build-system). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Write a build.zig file, add steps, options and tests, choose an optimization mode, and build a library together with a program that uses it.
 

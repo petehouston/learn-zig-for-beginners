@@ -1,6 +1,6 @@
 # Lists and Hash Maps in Zig
 
-The code for the post [Lists and Hash Maps in Zig](https://blog.petehouston.com/posts/zig-lists-hash-maps). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Lists and Hash Maps in Zig](https://blog.petehouston.com/posts/zig-lists-hash-maps). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Store growing data in Zig with ArrayList, look things up with hash maps and sets, and see when a queue, a priority queue or a linked list fits.
 

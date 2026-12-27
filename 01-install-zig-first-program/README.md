@@ -1,6 +1,6 @@
 # How to Install Zig and Run Your First Program
 
-The code for the post [How to Install Zig and Run Your First Program](https://blog.petehouston.com/posts/install-zig-first-program). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Install Zig and Run Your First Program](https://blog.petehouston.com/posts/install-zig-first-program). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Install Zig on Linux, macOS or Windows, set up your editor, then write a first program and learn how to run it, build it and start a project.
 

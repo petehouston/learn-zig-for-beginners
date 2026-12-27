@@ -1,6 +1,6 @@
 # Arrays and Slices in Zig
 
-The code for the post [Arrays and Slices in Zig](https://blog.petehouston.com/posts/zig-arrays-slices). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Arrays and Slices in Zig](https://blog.petehouston.com/posts/zig-arrays-slices). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Create, read, change, copy, sort and search arrays in Zig, take parts of them with slices, and see how nested and sentinel-terminated arrays work.
 

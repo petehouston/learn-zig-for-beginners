@@ -1,6 +1,6 @@
 # How to Debug a Zig Program
 
-The code for the post [How to Debug a Zig Program](https://blog.petehouston.com/posts/debug-zig-program). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Debug a Zig Program](https://blog.petehouston.com/posts/debug-zig-program). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Read Zig compiler errors and stack traces, print values, write log messages with std.log, and step through a program with GDB or LLDB.
 

@@ -1,6 +1,6 @@
 # Optionals in Zig
 
-The code for the post [Optionals in Zig](https://blog.petehouston.com/posts/zig-optionals). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Optionals in Zig](https://blog.petehouston.com/posts/zig-optionals). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Say that a value may be missing with a Zig optional, unwrap it safely with if, while and orelse, and know when .? and optional pointers make sense.
 

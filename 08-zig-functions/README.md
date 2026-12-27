@@ -1,6 +1,6 @@
 # Functions in Zig
 
-The code for the post [Functions in Zig](https://blog.petehouston.com/posts/zig-functions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Functions in Zig](https://blog.petehouston.com/posts/zig-functions). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Write functions in Zig with parameters and return values, make them public or inline, use recursion, and pass one function to another as a pointer.
 

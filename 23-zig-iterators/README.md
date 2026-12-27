@@ -1,6 +1,6 @@
 # Iterators in Zig
 
-The code for the post [Iterators in Zig](https://blog.petehouston.com/posts/zig-iterators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Iterators in Zig](https://blog.petehouston.com/posts/zig-iterators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Use a Zig iterator with while and next, write your own for ranges, trees and text, wrap one iterator in another, and see how the standard library does it.
 

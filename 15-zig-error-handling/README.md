@@ -1,6 +1,6 @@
 # Error Handling in Zig
 
-The code for the post [Error Handling in Zig](https://blog.petehouston.com/posts/zig-error-handling). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Error Handling in Zig](https://blog.petehouston.com/posts/zig-error-handling). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Return errors from Zig functions, pass them on with try, handle them one by one with catch and switch, and read an error return trace.
 

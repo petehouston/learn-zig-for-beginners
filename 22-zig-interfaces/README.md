@@ -1,6 +1,6 @@
 # Interfaces in Zig
 
-The code for the post [Interfaces in Zig](https://blog.petehouston.com/posts/zig-interfaces). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Interfaces in Zig](https://blog.petehouston.com/posts/zig-interfaces). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Zig has no interface keyword. Learn four ways to treat different types alike, from tagged unions and anytype to function pointer tables.
 

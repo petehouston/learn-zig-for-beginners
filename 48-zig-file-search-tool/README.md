@@ -1,6 +1,6 @@
 # How to Build a File Search Tool in Zig
 
-The code for the post [How to Build a File Search Tool in Zig](https://blog.petehouston.com/posts/zig-file-search-tool). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a File Search Tool in Zig](https://blog.petehouston.com/posts/zig-file-search-tool). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Build a small grep in Zig that walks through folders, skips binary files, prints file, line and column, and uses all processor cores.
 

@@ -1,6 +1,6 @@
 # Memory Allocators in Zig
 
-The code for the post [Memory Allocators in Zig](https://blog.petehouston.com/posts/zig-memory-allocators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Memory Allocators in Zig](https://blog.petehouston.com/posts/zig-memory-allocators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Learn how stack and heap differ in Zig, ask an allocator for memory and free it, pick the right allocator, use arenas and find memory leaks.
 

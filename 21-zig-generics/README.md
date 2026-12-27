@@ -1,6 +1,6 @@
 # Generics in Zig
 
-The code for the post [Generics in Zig](https://blog.petehouston.com/posts/zig-generics). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Generics in Zig](https://blog.petehouston.com/posts/zig-generics). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Write Zig functions and types that work with any type, use anytype and type parameters, set limits on them, and build a generic stack step by step.
 

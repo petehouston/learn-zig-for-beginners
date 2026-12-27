@@ -1,6 +1,6 @@
 # Strings in Zig
 
-The code for the post [Strings in Zig](https://blog.petehouston.com/posts/zig-strings). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Strings in Zig](https://blog.petehouston.com/posts/zig-strings). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Work with text in Zig, including escapes, multiline text, comparing, searching, splitting, joining and formatting, and handle UTF-8 letters correctly.
 

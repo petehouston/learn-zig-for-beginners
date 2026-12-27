@@ -1,6 +1,6 @@
 # How to Build a Calculator in Zig
 
-The code for the post [How to Build a Calculator in Zig](https://blog.petehouston.com/posts/zig-calculator). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Build a Calculator in Zig](https://blog.petehouston.com/posts/zig-calculator). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Write a calculator in Zig that understands 2 + 3 * (4 - 1), with a tokenizer, a small parser, variables, clear errors and tests.
 

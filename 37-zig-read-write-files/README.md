@@ -1,6 +1,6 @@
 # How to Read and Write Files in Zig
 
-The code for the post [How to Read and Write Files in Zig](https://blog.petehouston.com/posts/zig-read-write-files). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Read and Write Files in Zig](https://blog.petehouston.com/posts/zig-read-write-files). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Read files whole or line by line in Zig, write, append and copy them, work with folders and paths, and handle files that are missing.
 

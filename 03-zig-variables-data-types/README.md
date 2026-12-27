@@ -1,6 +1,6 @@
 # Variables and Data Types in Zig
 
-The code for the post [Variables and Data Types in Zig](https://blog.petehouston.com/posts/zig-variables-data-types). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Variables and Data Types in Zig](https://blog.petehouston.com/posts/zig-variables-data-types). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Learn const and var in Zig, how types are inferred, which basic types exist, and how scope, shadowing, undefined, tuples and destructuring work.
 

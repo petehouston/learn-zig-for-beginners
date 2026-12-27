@@ -1,6 +1,6 @@
 # How to Manage Packages in Zig
 
-The code for the post [How to Manage Packages in Zig](https://blog.petehouston.com/posts/zig-packages). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Manage Packages in Zig](https://blog.petehouston.com/posts/zig-packages). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Add a package to a Zig project with zig fetch, use it in build.zig, pin and update its version, and publish a package of your own.
 

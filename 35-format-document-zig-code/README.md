@@ -1,6 +1,6 @@
 # How to Format and Document Zig Code
 
-The code for the post [How to Format and Document Zig Code](https://blog.petehouston.com/posts/format-document-zig-code). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Format and Document Zig Code](https://blog.petehouston.com/posts/format-document-zig-code). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Format Zig code with zig fmt, follow the naming rules, write doc comments that help, and turn them into a searchable website with one command.
 

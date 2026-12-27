@@ -1,6 +1,6 @@
 # Type Conversion in Zig
 
-The code for the post [Type Conversion in Zig](https://blog.petehouston.com/posts/zig-type-conversion). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Type Conversion in Zig](https://blog.petehouston.com/posts/zig-type-conversion). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Convert between types in Zig with safe coercion and explicit casts, narrow numbers without surprises, and turn text into numbers and back again.
 

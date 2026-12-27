@@ -1,6 +1,6 @@
 # Operators in Zig
 
-The code for the post [Operators in Zig](https://blog.petehouston.com/posts/zig-operators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Operators in Zig](https://blog.petehouston.com/posts/zig-operators). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 See every operator in Zig with examples, including arithmetic, comparison, logic, bitwise, wrapping and saturating math, and which one goes first.
 

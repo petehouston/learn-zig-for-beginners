@@ -1,6 +1,6 @@
 # How to Work With Dates and Times in Zig
 
-The code for the post [How to Work With Dates and Times in Zig](https://blog.petehouston.com/posts/zig-dates-times). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Work With Dates and Times in Zig](https://blog.petehouston.com/posts/zig-dates-times). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Get the current time in Zig, measure how long code takes, sleep, turn a timestamp into a date, count days and handle time zones.
 

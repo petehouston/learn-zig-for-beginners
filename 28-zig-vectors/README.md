@@ -1,6 +1,6 @@
 # Vectors in Zig
 
-The code for the post [Vectors in Zig](https://blog.petehouston.com/posts/zig-vectors). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Vectors in Zig](https://blog.petehouston.com/posts/zig-vectors). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Calculate with several numbers at once using @Vector in Zig, compare, select and reduce lanes, and speed up loops over large arrays with SIMD.
 

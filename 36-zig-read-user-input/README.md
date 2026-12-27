@@ -1,6 +1,6 @@
 # How to Read User Input in Zig
 
-The code for the post [How to Read User Input in Zig](https://blog.petehouston.com/posts/zig-read-user-input). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [How to Read User Input in Zig](https://blog.petehouston.com/posts/zig-read-user-input). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Read lines, numbers, choices and whole pipes from standard input in Zig, trim them, check them, and ask again when the input makes no sense.
 

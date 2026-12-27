@@ -1,6 +1,6 @@
 # Pointers in Zig
 
-The code for the post [Pointers in Zig](https://blog.petehouston.com/posts/zig-pointers). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig) on [my blog](https://blog.petehouston.com).
+The code for the post [Pointers in Zig](https://blog.petehouston.com/posts/zig-pointers). It belongs to the series [Learn Zig for Beginners](https://blog.petehouston.com/series/learn-zig-for-beginners) on [my blog](https://blog.petehouston.com).
 
 Take an address and follow it in Zig, tell single-item from many-item pointers, and learn about const, alignment, volatile and C pointers.
 
