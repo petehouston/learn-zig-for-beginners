@@ -45,6 +45,9 @@ Each folder has a README with the command and the output of every example. A few
 | 11 | [Strings in Zig](https://blog.petehouston.com/posts/zig-strings) | [`11-zig-strings`](11-zig-strings) | Text, UTF-8, splitting, joining and formatting |
 | 12 | [Structs in Zig](https://blog.petehouston.com/posts/zig-structs) | [`12-zig-structs`](12-zig-structs) | Fields, default values, methods and memory layout |
 | 13 | [Enums and Unions in Zig](https://blog.petehouston.com/posts/zig-enums-unions) | [`13-zig-enums-unions`](13-zig-enums-unions) | Lists of named values, and values that carry data |
+| 14 | [Optionals in Zig](https://blog.petehouston.com/posts/zig-optionals) | [`14-zig-optionals`](14-zig-optionals) | Values that may be missing: `?T`, `orelse` and `.?` |
+| 15 | [Error Handling in Zig](https://blog.petehouston.com/posts/zig-error-handling) | [`15-zig-error-handling`](15-zig-error-handling) | Error sets, `try`, `catch` and error traces |
+| 16 | [Type Conversion in Zig](https://blog.petehouston.com/posts/zig-type-conversion) | [`16-zig-type-conversion`](16-zig-type-conversion) | Coercion, casts, and text to numbers and back |
 
 ## Having a question?
 
