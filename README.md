@@ -64,6 +64,9 @@ Each folder has a README with the command and the output of every example. A few
 | 30 | [How to Use the Zig Build System](https://blog.petehouston.com/posts/zig-build-system) | [`30-zig-build-system`](30-zig-build-system) | Write a `build.zig` with steps, options and libraries |
 | 31 | [How to Manage Packages in Zig](https://blog.petehouston.com/posts/zig-packages) | [`31-zig-packages`](31-zig-packages) | Make a package and use it in another project |
 | 32 | [How to Build a Zig Program for Another Platform](https://blog.petehouston.com/posts/zig-cross-compile) | [`32-zig-cross-compile`](32-zig-cross-compile) | Build for Windows, Linux and macOS from one computer |
+| 33 | [How to Write Unit Tests in Zig](https://blog.petehouston.com/posts/zig-unit-tests) | [`33-zig-unit-tests`](33-zig-unit-tests) | Write tests, find leaks, skip and filter tests |
+| 34 | [How to Debug a Zig Program](https://blog.petehouston.com/posts/debug-zig-program) | [`34-debug-zig-program`](34-debug-zig-program) | Read error messages and traces, log, and use a debugger |
+| 35 | [How to Format and Document Zig Code](https://blog.petehouston.com/posts/format-document-zig-code) | [`35-format-document-zig-code`](35-format-document-zig-code) | `zig fmt`, doc comments and generated documentation |
 
 ## Having a question?
 
