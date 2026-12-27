@@ -33,6 +33,12 @@ Each folder has a README with the command and the output of every example. A few
 | # | Post | Code | Summary |
 |---|---|---|---|
 | 1 | [How to Install Zig and Run Your First Program](https://blog.petehouston.com/posts/install-zig-first-program) | [`01-install-zig-first-program`](01-install-zig-first-program) | Install Zig on Linux, macOS or Windows and run a first program |
+| 2 | [Basic Syntax of Zig](https://blog.petehouston.com/posts/zig-basic-syntax) | [`02-zig-basic-syntax`](02-zig-basic-syntax) | Declarations, statements, comments, names and printing |
+| 3 | [Variables and Data Types in Zig](https://blog.petehouston.com/posts/zig-variables-data-types) | [`03-zig-variables-data-types`](03-zig-variables-data-types) | `const` and `var`, basic types, scope and tuples |
+| 4 | [Numbers in Zig](https://blog.petehouston.com/posts/zig-numbers) | [`04-zig-numbers`](04-zig-numbers) | Integers, floats, overflow, rounding and bits |
+| 5 | [Operators in Zig](https://blog.petehouston.com/posts/zig-operators) | [`05-zig-operators`](05-zig-operators) | Arithmetic, comparisons, `and`, `or`, shifts and precedence |
+| 6 | [Conditionals in Zig](https://blog.petehouston.com/posts/zig-conditionals) | [`06-zig-conditionals`](06-zig-conditionals) | `if`, `switch`, ranges and choices made at compile time |
+| 7 | [Loops in Zig](https://blog.petehouston.com/posts/zig-loops) | [`07-zig-loops`](07-zig-loops) | `for`, `while`, labels, and loops that return a value |
 
 ## Having a question?
 
