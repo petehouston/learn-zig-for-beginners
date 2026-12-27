@@ -55,6 +55,8 @@ Each folder has a README with the command and the output of every example. A few
 | 21 | [Generics in Zig](https://blog.petehouston.com/posts/zig-generics) | [`21-zig-generics`](21-zig-generics) | Functions and types that work with any type |
 | 22 | [Interfaces in Zig](https://blog.petehouston.com/posts/zig-interfaces) | [`22-zig-interfaces`](22-zig-interfaces) | Tagged unions, function pointers and tables of functions |
 | 23 | [Iterators in Zig](https://blog.petehouston.com/posts/zig-iterators) | [`23-zig-iterators`](23-zig-iterators) | Use iterators and write your own |
+| 24 | [Builtin Functions in Zig](https://blog.petehouston.com/posts/zig-builtin-functions) | [`24-zig-builtin-functions`](24-zig-builtin-functions) | The functions that start with `@`, sorted by purpose |
+| 25 | [Modules in Zig](https://blog.petehouston.com/posts/zig-modules) | [`25-zig-modules`](25-zig-modules) | Imports, `pub`, folders and modules |
 
 ## Having a question?
 
