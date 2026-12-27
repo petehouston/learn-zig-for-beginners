@@ -41,6 +41,10 @@ Each folder has a README with the command and the output of every example. A few
 | 7 | [Loops in Zig](https://blog.petehouston.com/posts/zig-loops) | [`07-zig-loops`](07-zig-loops) | `for`, `while`, labels, and loops that return a value |
 | 8 | [Functions in Zig](https://blog.petehouston.com/posts/zig-functions) | [`08-zig-functions`](08-zig-functions) | Parameters, return values, recursion and function pointers |
 | 9 | [Defer in Zig](https://blog.petehouston.com/posts/zig-defer) | [`09-zig-defer`](09-zig-defer) | Clean up with `defer` and `errdefer` |
+| 10 | [Arrays and Slices in Zig](https://blog.petehouston.com/posts/zig-arrays-slices) | [`10-zig-arrays-slices`](10-zig-arrays-slices) | Fixed arrays, slices, copying, searching and sorting |
+| 11 | [Strings in Zig](https://blog.petehouston.com/posts/zig-strings) | [`11-zig-strings`](11-zig-strings) | Text, UTF-8, splitting, joining and formatting |
+| 12 | [Structs in Zig](https://blog.petehouston.com/posts/zig-structs) | [`12-zig-structs`](12-zig-structs) | Fields, default values, methods and memory layout |
+| 13 | [Enums and Unions in Zig](https://blog.petehouston.com/posts/zig-enums-unions) | [`13-zig-enums-unions`](13-zig-enums-unions) | Lists of named values, and values that carry data |
 
 ## Having a question?
 
